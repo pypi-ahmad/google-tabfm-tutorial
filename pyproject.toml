@@ -1,0 +1,37 @@
+[project]
+name = "google-tabfm-tutorial"
+version = "0.1.0"
+description = "Reproducible notebooks + runner for Google TabFM and tabular baselines."
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  # Common stack
+  "numpy",
+  "pandas",
+  "scikit-learn",
+  "matplotlib",
+  "seaborn",
+
+  # Notebook execution
+  "ipykernel",
+  "nbclient",
+  "nbformat",
+  "pytest",
+
+  # Models / baselines used across notebooks
+  "torch",
+  "safetensors",
+  "xgboost",
+  "lightgbm",
+  "catboost",
+  "tabpfn",
+  "tabicl",
+  "autogluon.tabular[mitra]",
+
+  # TabFM: install from GitHub repo
+  "tabfm[pytorch] @ git+https://github.com/google-research/tabfm.git",
+]
+
+[tool.pytest.ini_options]
+addopts = "-q"
+testpaths = ["tests"]

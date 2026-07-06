@@ -1,5 +1,17 @@
 .venv/
+.venv-*/
 .cache_data/
 __pycache__/
 *.pyc
 .ipynb_checkpoints/
+
+# Training artifacts / caches (never commit)
+artifacts/
+catboost_info/
+*_model/
+
+# Test / tool caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+*.egg-info/
