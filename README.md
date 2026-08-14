@@ -66,3 +66,4 @@ This repository is MIT-licensed (see `LICENSE`).
 TabFM itself (code and weights) is distributed under its own license/terms by the upstream authors.
 Review upstream licensing before any commercial use.
 
+<p align="center">Made with ❤️ by Ahmad Mujtaba</p>
